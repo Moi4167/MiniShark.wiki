@@ -1,6 +1,6 @@
 # Minishark Wiki home
 
-## Feature development
+## Features development state
 
  
 
